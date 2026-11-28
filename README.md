@@ -1,6 +1,6 @@
-# Vector Search Engine | Hybrid Retrieval and Reranking
+# PJ3 — Vector Search Engine | Hybrid Retrieval and Reranking
 
-A standalone Python retrieval engine designed to demonstrate the search subsystem of an enterprise RAG architecture. It is independent of the parent FastAPI application.
+A standalone Python retrieval engine designed to demonstrate the search subsystem of an enterprise RAG architecture. It is a standalone repository, independent of [PJ2 — Semiconductor RAG API](https://github.com/jas1123kimo/chip-manual-fastapi).
 
 ## Architecture
 
@@ -31,10 +31,9 @@ flowchart TD
 
 ## Quick start (no API key or dependencies)
 
-Python 3.10+.
+Python 3.10+. Run these commands from this repository's root directory (the Codespaces default). 
 
 ```bash
-cd vector-search-engine
 python demo.py --query "setup and hold slack" --mode hybrid
 python demo.py --benchmark --k 3
 python -m unittest -v test_engine
@@ -72,4 +71,4 @@ The benchmark reports actual measurements from the current run; latency includes
 
 ## Production limitations
 
-This version is an in-memory retrieval prototype. It does not implement persistent FAISS indexes, distributed storage, ANN tuning, metadata filtering, authentication or concurrent serving. Qdrant persistence and HTTP serving are demonstrated separately in the parent RAG API. Use a representative evaluation corpus and validate online embedding, FAISS, and real reranker behavior before deployment. All DEMO-01 specifications are fictional examples.
+This version is an in-memory retrieval prototype. It does not implement persistent FAISS indexes, distributed storage, ANN tuning, metadata filtering, authentication or concurrent serving. Qdrant persistence and HTTP serving are demonstrated separately in [PJ2 — Semiconductor RAG API](https://github.com/jas1123kimo/chip-manual-fastapi). Use a representative evaluation corpus and validate online embedding, FAISS, and real reranker behavior before deployment. All DEMO-01 specifications are fictional examples.
